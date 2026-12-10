@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PromoFocus" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/promofocus_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <color name="promofocus_bg">#06070b</color>
+    <color name="promofocus_accent">#4f46e5</color>
+</resources>

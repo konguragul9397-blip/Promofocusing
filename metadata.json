@@ -1,0 +1,6 @@
+{
+  "name": "PromoFocus 2.0",
+  "description": "A focused study productivity platform with a locked focus timer, study analytics, task management, daily streak tracking, and ambient study soundscapes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

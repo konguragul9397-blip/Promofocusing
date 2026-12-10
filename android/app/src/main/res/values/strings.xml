@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PromoFocus 3.0</string>
+    <string name="focus_channel_name">Focus Timer &amp; Reminders</string>
+    <string name="focus_channel_description">Displays active countdown timers and focus session completion alerts</string>
+</resources>
